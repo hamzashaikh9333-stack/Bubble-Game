@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+#main {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(113, 72, 10);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#panel1 {
+  height: 85%;
+  width: 85%;
+  background-color: rgb(127, 11, 40);
+}
+
+#elem {
+  width: 100%;
+  height: 100px;
+  background-color: rgb(56, 4, 31);
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 0 20px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between h2 and box */
+}
+
+#elem .box {
+  height: 60px;
+  width: 60px;
+  background-color: rgb(16, 50, 39);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  color: #fff;
+}
+#elem h2 {
+  color: #957e7e;
+}
+#panel2 {
+  padding: 15px;
+  height: calc(100% - 100px);
+  width: 100%;
+  background-color: #1d187b;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  overflow: hidden;
+}
+.bubble {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 70px;
+  height: 70px;
+  background-color: cadetblue;
+  color: #fff;
+  border-radius: 50%;
+  font-weight: 900;
+}
+.bubble:hover {
+  background-color: rgb(48, 83, 84);
+  cursor: pointer;
+}
